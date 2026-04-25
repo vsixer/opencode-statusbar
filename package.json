@@ -1,0 +1,24 @@
+{
+  "name": "opencode-statusbar",
+  "version": "1.0.0",
+  "description": "OpenCode TUI plugin that shows current working directory and opencode version in the status bar",
+  "main": "./plugin.tsx",
+  "exports": {
+    "./tui": "./plugin.tsx"
+  },
+  "oc-plugin": ["tui"],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-tui-plugin",
+    "statusbar",
+    "cwd",
+    "version"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*",
+    "@opentui/solid": "*",
+    "solid-js": "*"
+  }
+}
